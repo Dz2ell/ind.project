@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Киберэтика: правила поведения в сети</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="logo">Киберэтика</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#netiquette" class="nav-link">Нетикет</a></li>
+                <li><a href="#cyberbullying" class="nav-link">Кибербуллинг</a></li>
+                <li><a href="#copyright" class="nav-link">Авторское право</a></li>
+                <li><a href="#test" class="nav-link">Пройти тест</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="netiquette" class="content-section">
+            <h1>Основы сетевого этикета (Нетикет)</h1>
+            <p>Нетикет — это набор правил, определяющих нормы поведения...
+            <!-- Основной текст раздела -->
+            </p>
+        </section>
+        <!-- Аналогичные разделы #cyberbullying, #copyright -->
+
+        <section id="test" class="test-section">
+            <div class="test-container" id="testContainer">
+                <h2>Проверьте свои знания</h2>
+                <button id="startTestBtn" class="btn-primary">Начать тест</button>
+                <div id="questionBlock" class="hidden">
+                    <p id="questionText"></p>
+                    <div id="answersContainer"></div>
+                    <button id="nextQuestionBtn" class="btn-secondary">Далее</button>
+                </div>
+                <div id="resultBlock" class="hidden"></div>
+            </div>
+        </section>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
